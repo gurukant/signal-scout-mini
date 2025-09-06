@@ -1,0 +1,7 @@
+requests
+feedparser
+pandas
+numpy
+scikit-learn
+sentence-transformers
+matplotlib
